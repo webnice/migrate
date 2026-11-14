@@ -109,3 +109,12 @@ migration-mkdir:
 ## Команды инструментов миграций.
 migration-commands:
 .PHONY: migration-commands
+
+## Помощь по дополнительным командам проекта.
+define PROJECT_HELP
+	@echo "    build                - Компиляция приложения."
+	@echo "    kill                 - Принудительное завершение процесса приложения."
+	@echo "    version              - Вывод на экран версии приложения."
+	@echo "    rpm                  - Создание RPM пакета."
+endef
+export PROJECT_HELP
