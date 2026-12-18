@@ -1,13 +1,13 @@
 module github.com/webnice/migrate/v2
 
-go 1.24.0
+go 1.25.0
 
 require (
 	github.com/ClickHouse/clickhouse-go v1.5.4
 	github.com/alecthomas/kingpin/v2 v2.4.0
-	github.com/go-sql-driver/mysql v1.10.1
+	github.com/go-sql-driver/mysql v1.11.0
 	github.com/lib/pq v1.12.3
-	github.com/mattn/go-sqlite3 v1.14.53
+	github.com/mattn/go-sqlite3 v1.14.55
 	github.com/webnice/dic v1.4.0
 	github.com/ziutek/mymysql v1.5.4
 )

@@ -64,7 +64,7 @@ dep: dep-init
 	done
 	@go mod download
 	@go mod tidy
-	@go mod vendor
+	## go mod vendor отключён: каталог vendor/ принудительно включает -mod=vendor и мешает go get и go mod tidy.
 	$(call PROJECT_DEPENDENCIES)
 .PHONY: dep
 

@@ -106,3 +106,6 @@ Thumbs.db
 /src/environments/version.constant.ts
 /assets/images/sprite-icons.clean.svg
 /assets/images/sprite-icons.full.svg
+
+## Каталог vendor не используется и не создаётся (см. Makefile, цель dep).
+/vendor/
